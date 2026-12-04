@@ -1,4 +1,4 @@
-//SMART TRAVEL PLANNER (Component 1 of phase 1)
+//SMART TRAVEL PLANNER (Component 1)
 #include <iostream>
 #include <string>
 #include <iomanip>
