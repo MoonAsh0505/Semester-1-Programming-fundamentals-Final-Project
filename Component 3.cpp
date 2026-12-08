@@ -5,7 +5,7 @@
 #include <iomanip>
 using namespace std;
 
-// CHANGE: Added NUM_DESTINATIONS and NUM_ACTIVITIES as named constants.
+// PHASE 2 CHANGE: Added NUM_DESTINATIONS and NUM_ACTIVITIES as named constants.
 // Only size/limit constants are global, actual data arrays are declared inside main().
 const int NUM_DESTINATIONS = 4;
 const int NUM_ACTIVITIES = 5;
