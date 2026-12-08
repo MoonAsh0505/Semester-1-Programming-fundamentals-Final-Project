@@ -31,7 +31,7 @@ void lookupActivityCost(const string destinationNames[], const string activityNa
 // Main function
 int main()
 {
-	// We are using parallel arrays, same index means same destination
+	// Using parallel arrays, same index means same destination
 	// 0 = Murree, 1 = Hunza, 2 = Swat, 3 = Naran
 	string destinationNames[NUM_DESTINATIONS] = { "Murree", "Hunza", "Swat", "Naran" };
 	int accommodationRate[NUM_DESTINATIONS] = { 9000, 12000, 8000, 10000 };
