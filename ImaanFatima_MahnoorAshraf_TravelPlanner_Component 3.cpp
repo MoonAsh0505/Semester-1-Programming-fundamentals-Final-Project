@@ -1,4 +1,4 @@
-// ImaanFatima_MahnoorAshraf_TravelPlanner_Arrays.cpp : This file contains the 'main' function. Program execution begins and ends there.
+// ImaanFatima_MahnoorAshraf_TravelPlanner_Component 3.cpp : This file contains the 'main' function. Program execution begins and ends there.
 //(Component 3)
 #include <iostream>
 #include <string>
