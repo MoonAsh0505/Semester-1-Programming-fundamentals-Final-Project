@@ -1,4 +1,4 @@
-//(Component 3)
+//Smart Travel Planner (Component 3)
 #include <iostream>
 #include <string>
 #include <iomanip>
